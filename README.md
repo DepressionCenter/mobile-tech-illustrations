@@ -3,7 +3,9 @@
 # Mobile Technologies for Research: Illustrations
 
 ## Description
-Diagrams and 3D models showcasing mobile technologies devices used in research, such as wearables, nearables, intermittent wearables, and smartphone sensors.
+Mobile Tech Illustrations is an open-source collection of diagrams, interactive 3D models, and downloadable assets for explaining devices used in mobile health and digital research. Topics include wearables, nearables, intermittent wearables, smartphone sensors, device-integration patterns, and glucose-monitor and insulin-delivery systems.
+
+Researchers, educators, and study teams can reuse the visuals in protocols, presentations, training materials, participant communications, and grant proposals. Browse the gallery, preview the examples, and download the available files for adaptation under the repository license.
 
 [<img src="ProjectPreview.png" title="Preview" alt="Example / Preview" style="width: 720px; height: auto;" />](https://github.com/DepressionCenter/mobile-tech-illustrations/blob/main/README.md)
 
