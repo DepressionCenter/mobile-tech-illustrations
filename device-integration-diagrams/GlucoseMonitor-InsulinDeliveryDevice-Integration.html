@@ -492,7 +492,7 @@ with this program. If not, see <https://www.gnu.org/licenses/>.
         productName: "LibreView",
         manufacturer: "Abbott",
         productType: "Remote Patient Monitoring Service",
-        url: "https://www.tandemdiabetes.com/healthcare-professionals/tandem-source-professional",
+        url: "https://www.libreview.com/",
         notes: "Proprietary cloud-based data management system for Abbott Freestyle Libre CGMs."
     },
 	
@@ -500,8 +500,16 @@ with this program. If not, see <https://www.gnu.org/licenses/>.
         productName: "Dexcom Clarity",
         manufacturer: "Dexcom",
         productType: "Remote Patient Monitoring Service",
-        url: "https://www.tandemdiabetes.com/healthcare-professionals/tandem-source-professional",
+        url: "https://clarity.dexcom.com/professional/",
         notes: "Proprietary cloud-based data management system for Dexcom CGMs."
+    },
+
+	BionicPortal: {
+        productName: "Bionic Portal",
+        manufacturer: "Beta Bionics",
+        productType: "Remote Patient Monitoring Service",
+        url: "https://portal.betabionics.com/",
+        notes: "Proprietary cloud-based data management system for Beta Bionics pumps."
     },
 
     AppleHealth: {
@@ -609,6 +617,7 @@ with this program. If not, see <https://www.gnu.org/licenses/>.
       { source: "FSLibre3Reader", target: "LibreView" },
       { source: "FreestyleLibre2Plus", target: "LibreView" },
       { source: "FreestyleLibre3Plus", target: "LibreView" },
+	  { source: "iLetBionicPancreas", target: "BionicPortal" },
 
       // --- Device to Third Party Cloud (Including OS Frameworks) ---
       { source: "DexcomG7_15Day", target: "AppleHealth" },
